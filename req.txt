@@ -1,0 +1,8 @@
+langchain
+chromadb
+sentence-transformers
+transformers
+accelerate
+pypdf
+streamlit
+pandas
